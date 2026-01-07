@@ -1,0 +1,1 @@
+This is a practical project based on my personal understanding of MCP.
